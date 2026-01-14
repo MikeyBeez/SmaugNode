@@ -1,0 +1,25 @@
+service:
+  host: "0.0.0.0"
+  port: 8200
+  workers: 1
+  reload: false
+
+security:
+  jwt_secret_key: "${JWT_SECRET_KEY:-change_this_in_production}"
+  jwt_algorithm: "HS256"
+  jwt_expiration_hours: 24
+  
+gpu:
+  max_memory_mb: 12288
+  max_concurrent_tasks: 4
+  memory_buffer_mb: 4096
+
+tasks:
+  sync_threshold_seconds: 25
+  default_timeout_seconds: 300
+  cleanup_interval_seconds: 60
+
+logging:
+  level: "INFO"
+  format: "json"
+  file: "logs/smaugnode.log"

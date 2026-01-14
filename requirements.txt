@@ -1,0 +1,48 @@
+# SmaugNode Requirements
+
+# Core dependencies
+fastapi>=0.100.0
+uvicorn[standard]>=0.20.0
+pydantic>=2.0.0
+pydantic-settings>=2.1.0
+
+# HTTP client for internal communication
+httpx>=0.24.0
+
+# Authentication and security
+python-jose[cryptography]>=3.3.0
+python-multipart>=0.0.6
+passlib[bcrypt]>=1.7.4
+
+# GPU and system monitoring
+nvidia-ml-py>=12.535.108
+psutil>=5.9.0
+
+# Data validation and serialization
+pydantic>=2.0.0
+
+# Async and concurrency
+asyncio-mqtt>=0.16.1
+
+# Logging and monitoring
+structlog>=23.1.0
+prometheus-client>=0.17.0
+
+# Configuration management
+PyYAML>=6.0
+
+# Testing dependencies
+pytest>=7.4.0
+pytest-asyncio>=0.21.0
+pytest-mock>=3.11.0
+httpx>=0.24.0  # For testing HTTP clients
+
+# Development dependencies
+black>=23.0.0
+isort>=5.12.0
+mypy>=1.5.0
+pre-commit>=3.3.0
+
+# Optional: Enhanced GPU support
+# torch>=2.0.0  # Uncomment if using PyTorch for GPU operations
+# transformers>=4.30.0  # Uncomment if using HuggingFace models directly
